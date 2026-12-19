@@ -42,14 +42,14 @@ TagManager:
   - 
   - 
   m_SortingLayers:
-  - name: Player
-    uniqueID: 2182948207
-    locked: 0
   - name: Background
     uniqueID: 3744143705
     locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 2182948207
     locked: 0
   m_RenderingLayers:
   - Default
