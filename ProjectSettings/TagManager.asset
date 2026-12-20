@@ -48,6 +48,9 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: NoLight
+    uniqueID: 1493043471
+    locked: 0
   - name: Player
     uniqueID: 2182948207
     locked: 0
