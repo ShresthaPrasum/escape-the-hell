@@ -9,14 +9,18 @@ public class TreeBranch : MonoBehaviour
     public int direction = -1;
 
     private Transform player;
-    private float baseAngle;
+    private float baseAngleZ;
+    private float baseAngleX;
+    private float baseAngleY;
     private float currentOffset;
 
     void Start()
     {
-        baseAngle = transform.localEulerAngles.z;
+        baseAngleZ = transform.localEulerAngles.z;
+        baseAngleX = transform.localEulerAngles.x;
+        baseAngleY = transform.localEulerAngles.y;
 
-        if (baseAngle > 180f) baseAngle -= 360f;
+        if (baseAngleZ > 180f) baseAngleZ -= 360f;
     }
 
     // Huge commit message problem
@@ -38,7 +42,7 @@ public class TreeBranch : MonoBehaviour
 
         currentOffset = Mathf.Lerp(currentOffset, targetOffset, speed * Time.fixedDeltaTime);
 
-        transform.localRotation = Quaternion.Euler(0f, 0f, baseAngle + currentOffset);
+        transform.localRotation = Quaternion.Euler(baseAngleX, baseAngleY, baseAngleZ + currentOffset);
     }
 
     void OnTriggerStay2D(Collider2D col)
