@@ -107,8 +107,6 @@ public class menu : MonoBehaviour
         Time.fixedDeltaTime = 0.02f;
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-
-
     }
 
     public void ResumeGame()

@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class MainMenuManager : MonoBehaviour
 {
     public string gameSceneName = "Hell1"; 
+    public string firstSceneName = "Hell1"; 
 
     void Start()
     {
@@ -25,6 +26,6 @@ public class MainMenuManager : MonoBehaviour
     {
         PlayerPrefs.DeleteAll();
 
-        SceneManager.LoadScene(gameSceneName);  
+        SceneManager.LoadScene(firstSceneName);  
     }
 }

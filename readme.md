@@ -16,13 +16,16 @@
 - You are normally destroy the explodable roots and blocks by using exploding ability
 - Huge monster waiting for you which takes you to the portal through it's body
 - Added many sound effects in the game it feels so much better now.
+- Added a new hell area
+- Added lava fall, lava lakes, responsive tree branches that falls when the player sit on it
+- Also added fog for the background objects(hills)
 
 ## Goal
 - To escape the hell and reach heaven
 
 ## Control
 - LeftMousebtn Dragging
-- Press Q for explosion
+- Press Q for explosion 
 - Esc for menu
 
 ## Technology Stack
@@ -35,5 +38,8 @@
 
 ## Demo Link
 [GameDemo](https://shresthaprasum.itch.io/escape-the-hell)
+
+## Tutorial Link
+[Tutorial](https://cdn.hackclub.com/01a29ca4-b738-781d-afe1-b9edcc5b5267/2026-12-22%2013-04-58.mp4)
 
 
